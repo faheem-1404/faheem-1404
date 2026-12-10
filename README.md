@@ -35,7 +35,7 @@
 #### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,sql,dart" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,sql,dart" alt="Python, C, C++, Java, JavaScript, SQL, and Dart" />
 </p>
 
 #### ⚙️ Frameworks & Tools
