@@ -63,7 +63,7 @@
   <img src="https://img.shields.io/badge/YOLO-5F25CD?style=for-the-badge" alt="YOLO badge" />
   <img src="https://img.shields.io/badge/Scikit-learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
   <img src="https://img.shields.io/badge/XGBoost-FF9900?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/RoBOflow-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RoBOflow-FF6F00?style=for-the-badge" alt="Roboflow" />
   <img src="https://img.shields.io/badge/ThingSpeak-007033?style=for-the-badge&logo=thing-speak&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 </p>
