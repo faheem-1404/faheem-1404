@@ -42,7 +42,7 @@
 
 **Hardware & Embedded**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,esp32,raspberry-pi,jetson" />
+  <img src="https://skillicons.dev/icons?i=arduino,esp32,raspberry-pi,jetson" alt="Arduino, ESP32, Raspberry Pi, and NVIDIA Jetson" />
 </p>
 
 **Development & Platforms**
