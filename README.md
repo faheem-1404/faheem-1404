@@ -47,7 +47,7 @@
 
 **Development & Platforms**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=github,linux,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=github,linux,git,vscode" alt="GitHub, Linux, Git, and Visual Studio Code" />
 </p>
 
 **AI & Computer Vision**
